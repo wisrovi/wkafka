@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:10,156
+¿100 cámaras a 30 FPS exigirían ~318 MB/s constantes en tu broker Kafka?
+
+2
+00:00:10,376 --> 00:00:25,599
+Sumando Ep. 10-13, vemos el impacto en ancho de banda del clúster.
+
+3
+00:00:25,819 --> 00:00:44,294
+Con Claim-Check el ingreso al broker baja de ~318 MB/s a ~498 KB/s (650x menos).
+
+4
+00:00:44,514 --> 00:00:55,929
+pip install wkafka  |  Ep. 15/40: Opciones de configuración Offload A-D

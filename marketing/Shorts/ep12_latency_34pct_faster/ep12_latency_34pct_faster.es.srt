@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,281
+¿Añade Redis latencia extra al enviar frames por Kafka?
+
+2
+00:00:05,501 --> 00:00:13,193
+En Ep. 11 ahorramos 99.8% en disco; hoy medimos la latencia end-to-end.
+
+3
+00:00:13,413 --> 00:00:29,755
+La latencia media E2E baja de 24.89 ms a 16.49 ms y la P95 cae de 35.83 a 27.84 ms.
+
+4
+00:00:29,975 --> 00:00:44,270
+pip install wkafka  |  Ep. 13/40: Tiempo real con on_expired='drop'

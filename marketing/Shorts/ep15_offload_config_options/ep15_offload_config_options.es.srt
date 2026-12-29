@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,071
+¿Quieres activar Claim-Check sin reescribir tus callbacks de consumidor?
+
+2
+00:00:06,291 --> 00:00:12,777
+En Ep. 14 vimos 650x menos red; hoy vemos cómo se configura en código.
+
+3
+00:00:12,997 --> 00:00:22,609
+WKafka entrega el mismo np.ndarray en msg.value con examples/16 y 17_offload.
+
+4
+00:00:22,829 --> 00:00:34,233
+pip install wkafka  |  Ep. 16/40: Reproducibilidad local con Docker Compose
