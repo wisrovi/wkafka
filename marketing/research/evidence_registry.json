@@ -1,0 +1,97 @@
+{
+  "repository": "wkafka",
+  "version": "1.5.2",
+  "verified_at": "2026-12-29",
+  "evidences": [
+    {
+      "id": "EV-WK-001",
+      "claim": "wkafka v1.5.2 es open source bajo licencia MIT, compatible con Python >=3.9,<3.15 y gestionado con Poetry",
+      "value": "v1.5.2 | MIT | Python >=3.9,<3.15",
+      "source": "pyproject.toml",
+      "location": "pyproject.toml#L1-L26",
+      "type": "manifest",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-002",
+      "claim": "Dependencias core: kafka-python-ng ^2.2.2, opencv-python ^4.9.0, numpy >=1.26.0,<3.0.0, loguru ^0.7.2, PyYAML ^6.0.1, Pillow ^10.2.0; extras opcionales snappy (python-snappy ^0.7.1) y redis (wredis >=1.1.0)",
+      "value": "6 core deps + 2 optional extras (snappy, redis)",
+      "source": "pyproject.toml",
+      "location": "pyproject.toml#L27-L41",
+      "type": "manifest",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-003",
+      "claim": "API principal basada en decoradores (@kafka.consumer, with kafka.producer() as p, kafka.run_consumers) con alias WKafka/Wkafka y soporte legacy wkafka.wkafka",
+      "value": "WKafka, Message, Wkafka, wkafka",
+      "source": "wkafka/__init__.py & README.md",
+      "location": "wkafka/__init__.py#L1-L15",
+      "type": "source_code",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-004",
+      "claim": "5 serializadores nativos integrados: format='json', 'yaml', 'image' (OpenCV/Pillow), 'file' (binarios PDF/ZIP/TXT) y 'pydantic' (v1/v2)",
+      "value": "5 native serializers",
+      "source": "README.md",
+      "location": "README.md#L28-L33",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-005",
+      "claim": "Benchmark empírico de transmisión de vídeo HD 1080p (1920x1080 RGB, 6.22 MB raw) vía Docker Compose (KRaft + Redis 7.2): Claim-Check con WRedis reduce el payload en broker de 106.0 KB a 166 bytes (654x menor, 99.85% reducción), uso de disco 1h@30FPS de 10.92 GB a 17.1 MB (99.8% ahorro), latencia media E2E de 24.89 ms a 16.49 ms (34% más rápido) y P95 de 35.83 ms a 27.84 ms (22% menor)",
+      "value": "106.0 KB -> 166 bytes (654x) | 24.89 ms -> 16.49 ms | 10.92 GB -> 17.1 MB",
+      "source": "README.md & benchmark_offload.py",
+      "location": "README.md#L486-L512",
+      "type": "benchmark",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-006",
+      "claim": "Modo background=True con ThreadPoolExecutor y commit_on_receive=True evita caída de heartbeats en tareas ML/AI largas",
+      "value": "background=True + background_workers + commit_on_receive=True",
+      "source": "README.md",
+      "location": "README.md#L400-L423",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-007",
+      "claim": "Auto-escalado dinámico de particiones (partition_scale=True) mediante KafkaAdminClient.describe_topics() y create_partitions()",
+      "value": "partition_scale=True",
+      "source": "README.md",
+      "location": "README.md#L427-L443",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-008",
+      "claim": "17 directorios de ejemplos reproducibles en examples/ (01_basic hasta 17_offload_extended)",
+      "value": "17 example directories",
+      "source": "examples/",
+      "location": "examples/",
+      "type": "examples",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-009",
+      "claim": "Soporte de seguridad empresarial: SASL (PLAIN, SCRAM-256, SCRAM-512), SSL/TLS, SOCKS5, reintentos exponenciales con DLQ, commits manuales y handlers async def",
+      "value": "SASL/SSL/SOCKS5 + DLQ + async def",
+      "source": "README.md",
+      "location": "README.md#L95-L106",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WK-010",
+      "claim": "La ejecución de pytest en el entorno Python global del host arrojó 4 errores de colección por ausencia de poetry/kafka-python-ng en el entorno global",
+      "value": "4 collection errors in global Python (missing kafka-python-ng)",
+      "source": "pytest",
+      "location": "tests/",
+      "type": "test_run",
+      "status": "VERIFIED_LIMITATION"
+    }
+  ]
+}
