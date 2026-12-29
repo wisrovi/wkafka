@@ -1,1 +1,1 @@
-Los bytes no viajan solos: Claves de partición y headers contextuales en Kafka.
+Headers Estructurados y Escalado de Particiones en Kafka con Python y WKafka
