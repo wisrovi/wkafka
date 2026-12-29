@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,377
+¿Por qué falla pytest en un Python global sin dependencias Kafka?
+
+2
+00:00:05,597 --> 00:00:10,462
+En la Suite Wisrovi documentamos siempre las condiciones reales de prueba.
+
+3
+00:00:10,682 --> 00:00:19,824
+Sin poetry/kafka-python-ng global pytest da 4 errores de colección; usa docker y poetry.
+
+4
+00:00:20,044 --> 00:00:31,597
+pip install wkafka  |  Ep. 40/40: Cierre de Serie — Prueba WKafka en 10s

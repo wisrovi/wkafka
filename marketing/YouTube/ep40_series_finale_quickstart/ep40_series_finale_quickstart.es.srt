@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,932
+¿40 episodios de Kafka en Python: listo para borrar tu boilerplate?
+
+2
+00:00:06,152 --> 00:00:14,462
+Llegamos al final de la serie WKafka v1.5.2 con licencia MIT y 17 suites.
+
+3
+00:00:14,682 --> 00:00:25,403
+pip install wkafka: decoradores, 5 serializadores, DLQ y Claim-Check con WRedis.
+
+4
+00:00:25,623 --> 00:00:38,328
+pip install wkafka  |  Serie completa en github.com/wisrovi/wkafka

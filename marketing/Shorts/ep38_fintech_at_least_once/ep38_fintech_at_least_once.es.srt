@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,305
+¿Qué exige un flujo crítico de pagos sobre Apache Kafka en Python?
+
+2
+00:00:06,525 --> 00:00:15,902
+Unimos seguridad (Ep. 25) con commits manuales y DLQ (Ep. 19-20).
+
+3
+00:00:16,122 --> 00:00:28,144
+SASL SCRAM-512 + auto_commit=False + msg.commit() + reintentos exponenciales.
+
+4
+00:00:28,364 --> 00:00:40,707
+pip install wkafka  |  Ep. 39/40: Transparencia QA del entorno
