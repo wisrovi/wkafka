@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,089
+¿Temes actualizar un paquete por rupturas silenciosas de imports?
+
+2
+00:00:05,309 --> 00:00:10,782
+Cerramos Temporada 4 verificando la estabilidad de exports en __init__.py.
+
+3
+00:00:11,002 --> 00:00:22,096
+WKafka exporta WKafka, Message y mantiene Wkafka / wkafka.wkafka por compatibilidad.
+
+4
+00:00:22,316 --> 00:00:37,625
+pip install wkafka  |  Ep. 33/40 (T5): WKafka vs confluent-kafka-python
