@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,252
+¿Cansado de escribir loops poll() y decodificadores manuales en Kafka?
+
+2
+00:00:06,472 --> 00:00:14,355
+Arranca la serie WKafka v1.5.2: lleva Apache Kafka en Python a un decorador.
+
+3
+00:00:14,575 --> 00:00:23,995
+WKafka envuelve kafka-python-ng con @kafka.consumer y context managers seguros.
+
+4
+00:00:24,215 --> 00:00:39,576
+pip install wkafka  |  Ep. 2/40: Productores seguros con auto-flush

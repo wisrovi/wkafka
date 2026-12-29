@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,903
+¿Envías documentos PDF o ZIP entre microservicios por Kafka?
+
+2
+00:00:07,123 --> 00:00:13,524
+Igual que las imágenes en Ep. 6, WKafka transporta binarios arbitrarios.
+
+3
+00:00:13,744 --> 00:00:20,145
+format='file' gestiona PDFs, ZIPs y archivos sin escribir wrappers manuales.
+
+4
+00:00:20,365 --> 00:00:32,099
+pip install wkafka  |  Ep. 8/40: Compresión Snappy y fallback Gzip

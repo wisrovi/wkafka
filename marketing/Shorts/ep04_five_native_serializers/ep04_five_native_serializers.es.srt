@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,180
+¿Sigues escribiendo json.dumps y cv2.imencode en cada servicio?
+
+2
+00:00:07,400 --> 00:00:13,523
+Con keys y headers listos (Ep. 3), hoy eliminamos serialización repetitiva.
+
+3
+00:00:13,743 --> 00:00:22,053
+WKafka soporta format='json', 'yaml', 'image', 'file' y 'pydantic' de serie.
+
+4
+00:00:22,273 --> 00:00:32,387
+pip install wkafka  |  Ep. 5/40: Validación estricta con Pydantic v1 y v2

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,740
+¿Pagas de más en ancho de banda entre productores y brokers Kafka?
+
+2
+00:00:05,960 --> 00:00:09,993
+Cerramos Temporada 1 optimizando el tamaño en red de nuestros mensajes.
+
+3
+00:00:10,213 --> 00:00:18,149
+Con wkafka[snappy] activa Snappy automático; si no, hace fallback limpio a Gzip.
+
+4
+00:00:18,369 --> 00:00:38,830
+pip install wkafka  |  Ep. 9/40 (T2): Claim-Check 1080p con WRedis (654x menos payload)

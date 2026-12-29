@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,071
+¿Necesitas enviar frames de cámara por Kafka sin convertir bytes a mano?
+
+2
+00:00:06,291 --> 00:00:15,988
+Tras validar modelos en Ep. 5, hoy movemos matrices numpy.ndarray de visión.
+
+3
+00:00:16,208 --> 00:00:24,241
+format='image' serializa y decodifica OpenCV/Pillow directamente en msg.value.
+
+4
+00:00:24,461 --> 00:00:36,099
+pip install wkafka  |  Ep. 7/40: Envío de archivos binarios PDF y ZIP

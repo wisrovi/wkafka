@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,377
+¿Pierdes mensajes en Kafka porque el proceso termina antes del flush?
+
+2
+00:00:05,597 --> 00:00:14,452
+En Ep. 1 vimos @kafka.consumer; hoy enviamos mensajes sin fugas de sockets.
+
+3
+00:00:14,672 --> 00:00:26,971
+El context manager with kafka.producer() as p garantiza flush() y cierre limpio.
+
+4
+00:00:27,191 --> 00:00:39,993
+pip install wkafka  |  Ep. 3/40: Claves de partición y headers JSON
