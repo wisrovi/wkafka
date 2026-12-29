@@ -176,7 +176,7 @@ RAW_EPISODES = [
      "Tras dominar DLQ en Ep. 20, simplificamos el enrutamiento de topics.",
      "@kafka.consumer acepta listas de topics y expresiones regulares nativas.",
      "Ep. 22/40: Filtrado por clave de partición",
-     ["# Suscripción a múltiples topics o patrones regex", "@kafka.consumer(topic='events.*', format='json')", "def on_any_event(msg): handle(msg.value)"],
+     ["# Suscripción a múltiples topics o patrones regex", "@kafka.consumer(pattern='events.*', format='json')", "def on_any_event(msg): handle(msg.value)"],
      "Multi-Topic & Regex  |  examples/10_multi_topic_regex", "EV-WK-008, EV-WK-009"),
 
     ("ep22_partition_key_filtering", "T3 · Ep. 22/40", "Filtrado Selectivo por Clave de Partición",

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,529
+¿Integras Kafka con servicios asyncio sin bloquear el event loop?
+
+2
+00:00:06,749 --> 00:00:13,107
+Tras el filtrado por clave (Ep. 22), pasamos a ejecución asíncrona nativa.
+
+3
+00:00:13,327 --> 00:00:19,035
+Registra funciones async def directamente en @kafka.consumer.
+
+4
+00:00:19,255 --> 00:00:30,563
+pip install wkafka  |  Ep. 24/40: Patrón Request-Response sobre Kafka

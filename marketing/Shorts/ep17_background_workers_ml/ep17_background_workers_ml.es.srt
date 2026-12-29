@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,956
+¿Kafka expulsa tu consumidor del grupo cuando una inferencia tarda 10 minutos?
+
+2
+00:00:07,176 --> 00:00:13,715
+Arranca Temporada 3: cómo ejecutar tareas ML pesadas sin perder heartbeats.
+
+3
+00:00:13,935 --> 00:00:21,499
+background=True y background_workers=4 descargan el trabajo a un ThreadPoolExecutor.
+
+4
+00:00:21,719 --> 00:00:33,037
+pip install wkafka  |  Ep. 18/40: Auto-escalado de particiones (partition_scale)

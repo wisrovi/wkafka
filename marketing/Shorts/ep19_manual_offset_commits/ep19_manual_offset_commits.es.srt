@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,305
+¿Auto-commit confirma mensajes antes de que tu base de datos guarde el pago?
+
+2
+00:00:06,525 --> 00:00:13,247
+En Ep. 18 escalamos particiones; hoy blindamos la consistencia de negocio.
+
+3
+00:00:13,467 --> 00:00:20,379
+Con auto_commit=False, el offset solo se confirma cuando llamas a msg.commit().
+
+4
+00:00:20,599 --> 00:00:31,545
+pip install wkafka  |  Ep. 20/40: Reintentos exponenciales y Dead Letter Queue
