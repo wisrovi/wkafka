@@ -1,1 +1,1 @@
-El mito de la 'cola ordenada' y las dos primitivas Kafka que lo hacen real.
+Los bytes no viajan solos: Claves de partición y headers contextuales en Kafka.
