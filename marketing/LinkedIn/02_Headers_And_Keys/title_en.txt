@@ -1,0 +1,1 @@
+Structured Kafka Headers & Partition Scaling in Python with WKafka

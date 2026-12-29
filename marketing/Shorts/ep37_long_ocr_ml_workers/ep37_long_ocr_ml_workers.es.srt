@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:09,047
+¿Tus consumidores de OCR o LLM pierden el grupo Kafka tras cada documento?
+
+2
+00:00:09,267 --> 00:00:18,815
+Combinamos Ep. 7 (format='file') y Ep. 17 (background=True).
+
+3
+00:00:19,035 --> 00:00:27,431
+ThreadPoolExecutor procesa PDFs pesados mientras el loop poll sigue enviando heartbeats.
+
+4
+00:00:27,651 --> 00:00:48,484
+pip install wkafka  |  Ep. 38/40: Caso real — Microservicios Financieros con DLQ

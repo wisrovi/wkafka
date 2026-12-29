@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:09,601
+¿10.92 GB de disco por hora por una sola cámara 1080p a 30 FPS?
+
+2
+00:00:09,821 --> 00:00:19,380
+Tras el 654x en red de Ep. 10, hoy medimos el disco del broker en 1 hora.
+
+3
+00:00:19,600 --> 00:00:29,115
+WKafka RAM Offload baja el disco de 10.92 GB a 17.1 MB por hora por cámara.
+
+4
+00:00:29,335 --> 00:00:43,065
+pip install wkafka  |  Ep. 12/40: Latencia E2E 34% más rápida (16.49 ms)

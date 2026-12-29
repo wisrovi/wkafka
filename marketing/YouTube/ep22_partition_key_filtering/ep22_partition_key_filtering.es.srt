@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,263
+¿Consumes un topic compartido pero solo te interesan ciertas claves?
+
+2
+00:00:06,483 --> 00:00:13,535
+Complementando las suscripciones de Ep. 21, hoy filtramos por key.
+
+3
+00:00:13,755 --> 00:00:20,625
+WKafka permite filtrar mensajes entrantes por clave directamente en el decorador.
+
+4
+00:00:20,845 --> 00:00:33,177
+pip install wkafka  |  Ep. 23/40: Handlers asíncronos con async / await

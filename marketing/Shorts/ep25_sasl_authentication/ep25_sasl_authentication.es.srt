@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,185
+¿Cómo conectas Python a un clúster Kafka autenticado en producción?
+
+2
+00:00:05,405 --> 00:00:11,209
+Arranca Temporada 4: seguridad y operación empresarial con WKafka.
+
+3
+00:00:11,429 --> 00:00:22,107
+Soporte integrado para SASL PLAIN, SCRAM-SHA-256 y SCRAM-SHA-512.
+
+4
+00:00:22,327 --> 00:00:37,219
+pip install wkafka  |  Ep. 26/40: Cifrado SSL/TLS y proxies SOCKS5

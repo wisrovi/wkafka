@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:08,439
+¿Basta un framework JSON cuando transmites vídeo OpenCV a 30 FPS?
+
+2
+00:00:08,659 --> 00:00:15,604
+En Ep. 33 comparamos con confluent; hoy analizamos FastStream.
+
+3
+00:00:15,824 --> 00:00:26,310
+FastStream brilla en JSON/AsyncAPI; WKafka destaca en 1080p con 654x menos payload.
+
+4
+00:00:26,530 --> 00:00:40,174
+pip install wkafka  |  Ep. 35/40: WKafka vs kafka-python-ng puro

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,836
+¿Tu modelo YOLO procesa frames atrasados de hace 20 segundos?
+
+2
+00:00:06,056 --> 00:00:13,854
+Con latencia de 16.49 ms (Ep. 12), hoy evitamos colas obsoletas en visión.
+
+3
+00:00:14,074 --> 00:00:23,216
+Con TTL de 5s y on_expired='drop', frames viejos expiran en RAM sin bloquear.
+
+4
+00:00:23,436 --> 00:00:35,864
+pip install wkafka  |  Ep. 14/40: 100 cámaras a 30 FPS sin cuello de botella

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,444
+¿Lanzas 4 hilos consumidores pero tu topic solo tiene 1 partición?
+
+2
+00:00:06,664 --> 00:00:15,049
+Tras desacoplar workers en Ep. 17, hoy desbloqueamos paralelismo real.
+
+3
+00:00:15,269 --> 00:00:26,321
+partition_scale=True usa KafkaAdminClient para crear o ampliar particiones automáticamente.
+
+4
+00:00:26,541 --> 00:00:40,142
+pip install wkafka  |  Ep. 19/40: Entrega At-Least-Once con commits manuales

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,305
+¿Duplicas handlers idénticos para cada región o tipo de evento?
+
+2
+00:00:06,525 --> 00:00:14,879
+Tras dominar DLQ en Ep. 20, simplificamos el enrutamiento de topics.
+
+3
+00:00:15,099 --> 00:00:21,830
+@kafka.consumer acepta listas de topics y expresiones regulares nativas.
+
+4
+00:00:22,050 --> 00:00:32,803
+pip install wkafka  |  Ep. 22/40: Filtrado por clave de partición

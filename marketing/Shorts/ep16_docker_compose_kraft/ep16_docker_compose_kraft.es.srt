@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,932
+¿Pierdes horas montando Zookeeper, Kafka y Redis para probar un benchmark?
+
+2
+00:00:06,152 --> 00:00:11,305
+Cerramos Temporada 2 con el entorno reproducible incluido en el repositorio.
+
+3
+00:00:11,525 --> 00:00:32,603
+enviroment/docker-compose.yml levanta Apache Kafka KRaft y Redis 7.2 al instante.
+
+4
+00:00:32,823 --> 00:00:47,011
+pip install wkafka  |  Ep. 17/40 (T3): Cero caída de heartbeats con background=True

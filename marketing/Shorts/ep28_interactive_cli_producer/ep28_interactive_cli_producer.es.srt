@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,420
+¿Necesitas inyectar eventos de prueba manualmente en un topic Kafka?
+
+2
+00:00:05,640 --> 00:00:11,859
+Tras configurar por YAML (Ep. 27), probamos flujos en vivo desde consola.
+
+3
+00:00:12,079 --> 00:00:20,197
+examples/14_interactive_producer/ ofrece un productor interactivo listo para debug.
+
+4
+00:00:20,417 --> 00:00:30,808
+pip install wkafka  |  Ep. 29/40: Logs estructurados con Loguru

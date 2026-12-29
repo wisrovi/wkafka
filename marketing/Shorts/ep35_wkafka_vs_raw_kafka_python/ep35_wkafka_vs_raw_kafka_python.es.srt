@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,028
+¿Por qué no usar directamente kafka-python-ng sin ninguna capa encima?
+
+2
+00:00:06,248 --> 00:00:11,998
+WKafka se construye sobre kafka-python-ng: veamos qué te ahorra realmente.
+
+3
+00:00:12,218 --> 00:00:19,920
+Evitas escribir poll loops, commits, DLQ, background workers ni partition scaling.
+
+4
+00:00:20,140 --> 00:00:32,995
+pip install wkafka  |  Ep. 36/40: Caso real — Pipeline YOLO en Tiempo Real

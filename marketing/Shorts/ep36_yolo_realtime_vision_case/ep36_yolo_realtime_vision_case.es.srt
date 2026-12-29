@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,932
+¿Cómo conectas extractores de vídeo con workers YOLO sin colapsar Kafka?
+
+2
+00:00:06,152 --> 00:00:12,595
+Aplicamos Claim-Check (Ep. 9-15) a un clúster real de Visión Artificial.
+
+3
+00:00:12,815 --> 00:00:23,397
+650x menos ancho de banda (~498 KB/s) y TTL 5s para inferencia siempre al día.
+
+4
+00:00:23,617 --> 00:00:36,611
+pip install wkafka  |  Ep. 37/40: Caso real — OCR de documentos de 10 minutos

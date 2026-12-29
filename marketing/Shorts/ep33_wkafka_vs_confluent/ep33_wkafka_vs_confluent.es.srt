@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,721
+¿Cuándo elegir confluent-kafka en C frente a los decoradores de WKafka?
+
+2
+00:00:06,941 --> 00:00:12,318
+Arranca Temporada 5: comparativas honestas y casos reales en producción.
+
+3
+00:00:12,538 --> 00:00:21,403
+confluent-kafka da latencia C mínima; WKafka evita boilerplate y añade Claim-Check.
+
+4
+00:00:21,623 --> 00:00:32,291
+pip install wkafka  |  Ep. 34/40: WKafka vs FastStream

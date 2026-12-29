@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,697
+¿Tus consumidores Kafka llenan el disco de logs o usan print()?
+
+2
+00:00:05,917 --> 00:00:12,787
+Con pruebas en vivo listas (Ep. 28), auditamos observabilidad interna.
+
+3
+00:00:13,007 --> 00:00:23,632
+WKafka integra loguru ^0.7.2 con rotación automática (10 MB) en wkafka.log.
+
+4
+00:00:23,852 --> 00:00:36,429
+pip install wkafka  |  Ep. 30/40: Tipado estricto mypy y calidad Ruff

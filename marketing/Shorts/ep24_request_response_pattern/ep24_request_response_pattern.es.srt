@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,305
+¿Necesitas respuesta síncrona o correlacionada sobre eventos Kafka?
+
+2
+00:00:06,525 --> 00:00:11,678
+Cerramos Temporada 3 combinando handlers y headers en patrones avanzados.
+
+3
+00:00:11,898 --> 00:00:19,419
+examples/05_patterns/ demuestra flujos Request-Response y Worker-Client.
+
+4
+00:00:19,639 --> 00:00:36,238
+pip install wkafka  |  Ep. 25/40 (T4): Seguridad enterprise con SASL y SSL

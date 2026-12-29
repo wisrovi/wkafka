@@ -1,1 +1,1 @@
-El mito de la 'cola ordenada' y las dos primitivas Kafka que lo hacen real.
+Headers Estructurados y Escalado de Particiones en Kafka con Python y WKafka

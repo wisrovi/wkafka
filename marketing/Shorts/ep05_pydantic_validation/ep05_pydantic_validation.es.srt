@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,228
+¿Un JSON malformado tumba tu consumidor Kafka en producción?
+
+2
+00:00:05,448 --> 00:00:13,279
+De los 5 formatos de Ep. 4, hoy blindamos contratos con Pydantic v1/v2.
+
+3
+00:00:13,499 --> 00:00:19,622
+WKafka valida y reconstruye el BaseModel automáticamente antes de tu handler.
+
+4
+00:00:19,842 --> 00:00:30,371
+pip install wkafka  |  Ep. 6/40: Streaming de imágenes OpenCV y Pillow

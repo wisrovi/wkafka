@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:04,908
+¿Un fallo temporal de red bloquea toda tu partición Kafka?
+
+2
+00:00:05,128 --> 00:00:11,625
+Combinando commits manuales (Ep. 19), hoy aislamos mensajes venenosos.
+
+3
+00:00:11,845 --> 00:00:19,451
+WKafka reintenta con backoff exponencial y enruta fallos persistentes a la DLQ.
+
+4
+00:00:19,671 --> 00:00:31,597
+pip install wkafka  |  Ep. 21/40: Suscripciones multi-topic y regex

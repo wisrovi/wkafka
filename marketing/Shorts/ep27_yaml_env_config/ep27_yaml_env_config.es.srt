@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,239
+¿Hardcodeas direcciones de brokers dentro de tus scripts Python?
+
+2
+00:00:05,459 --> 00:00:12,916
+En Ep. 26 aseguramos el transporte; hoy externalizamos configuración.
+
+3
+00:00:13,136 --> 00:00:20,657
+WKafka integra PyYAML ^6.0.1 y resuelve KAFKA_SERVER o config YAML.
+
+4
+00:00:20,877 --> 00:00:32,515
+pip install wkafka  |  Ep. 28/40: Productor CLI interactivo en ejemplos

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,233
+¿Tus brokers Kafka viven detrás de una VPC privada o túnel SOCKS5?
+
+2
+00:00:07,453 --> 00:00:13,855
+Tras SASL en Ep. 25, hoy aseguramos el transporte de red.
+
+3
+00:00:14,075 --> 00:00:22,939
+WKafka soporta SSL/TLS y enrutamiento mediante proxies SOCKS5.
+
+4
+00:00:23,159 --> 00:00:37,315
+pip install wkafka  |  Ep. 27/40: Configuración por YAML y variables de entorno

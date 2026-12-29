@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,975
+¿Te bloquea actualizar a Python 3.12+ por clientes Kafka antiguos?
+
+2
+00:00:06,195 --> 00:00:13,246
+Además de mypy strict (Ep. 30), probamos compatibilidad entre versiones.
+
+3
+00:00:13,466 --> 00:00:22,565
+WKafka usa kafka-python-ng y valida Python 3.9 a 3.14 mediante tox.
+
+4
+00:00:22,785 --> 00:00:35,128
+pip install wkafka  |  Ep. 32/40: Legacy alias Wkafka y transición limpia

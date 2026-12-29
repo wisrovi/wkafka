@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,089
+¿Tus eventos de un mismo sensor llegan desordenados al consumidor?
+
+2
+00:00:05,309 --> 00:00:11,657
+Tras asegurar el flush en Ep. 2, hoy controlamos particiones y metadatos.
+
+3
+00:00:11,877 --> 00:00:19,814
+key garantiza misma partición y headers serializa dicts/listas a JSON automáticamente.
+
+4
+00:00:20,034 --> 00:00:31,075
+pip install wkafka  |  Ep. 4/40: Los 5 serializadores nativos de WKafka

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:08,161
+¿Saturas el heap JVM de Kafka enviando frames 1080p a 30 FPS?
+
+2
+00:00:08,381 --> 00:00:14,409
+Arranca Temporada 2: cómo desacoplar payloads pesados usando WRedis.
+
+3
+00:00:14,629 --> 00:00:23,589
+WKafka guarda los bytes en Redis RAM y envía solo un puntero de ~166 bytes por Kafka.
+
+4
+00:00:23,809 --> 00:00:39,725
+pip install wkafka  |  Ep. 10/40: Benchmark real — de 106.0 KB a 166 bytes (654x)

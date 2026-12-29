@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,932
+¿Cuánto reduce realmente Claim-Check la carga sobre tu broker Kafka?
+
+2
+00:00:06,152 --> 00:00:14,505
+En Ep. 9 vimos la arquitectura; hoy vemos los números de benchmark_offload.py.
+
+3
+00:00:14,725 --> 00:00:32,230
+En frames 1080p RGB (6.22 MB raw), el payload en broker cae de 106.0 KB a 166 bytes.
+
+4
+00:00:32,450 --> 00:00:46,563
+pip install wkafka  |  Ep. 11/40: Ahorro del 99.8% en disco del broker

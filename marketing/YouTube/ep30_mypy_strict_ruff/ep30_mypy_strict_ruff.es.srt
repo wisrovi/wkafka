@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,836
+¿Tu librería Kafka rompe el type-checking estricto de tu proyecto?
+
+2
+00:00:06,056 --> 00:00:13,097
+Tras el logging en Ep. 29, revisamos el rigor estático del paquete.
+
+3
+00:00:13,317 --> 00:00:24,315
+pyproject.toml exige mypy strict=true y reglas Ruff E/F/B/I.
+
+4
+00:00:24,535 --> 00:00:40,035
+pip install wkafka  |  Ep. 31/40: Compatibilidad Python 3.9 a 3.14 con tox
